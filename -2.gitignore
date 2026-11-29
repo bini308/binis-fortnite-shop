@@ -1,0 +1,17 @@
+# Secrets - never commit these
+.env
+
+# Database files (contain user balances and history)
+*.db
+*.db-wal
+*.db-shm
+data/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Logs
+*.log
