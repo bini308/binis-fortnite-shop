@@ -1,0 +1,21 @@
+# Copy this file to .env (on your computer) and fill in the values.
+# NEVER commit the real .env file to GitHub.
+
+# Your bot token from the Discord Developer Portal (Bot -> Reset Token)
+DISCORD_TOKEN=paste_your_bot_token_here
+
+# The ID of your #gift-requests channel (right-click the channel -> Copy Channel ID)
+GIFT_REQUESTS_CHANNEL_ID=123456789012345678
+
+# The ID of your #stock channel, where every stock change is posted (Copy Channel ID)
+STOCK_CHANNEL_ID=123456789012345678
+
+# Optional: your server ID (right-click the server name -> Copy Server ID).
+# Makes slash commands appear within seconds. Leave empty to sync globally (can take ~1 hour).
+GUILD_ID=123456789012345678
+
+# Where the SQLite database file is stored.
+# Locally: data/bot_data.db
+# On a hosting provider with persistent storage: use the path of your mounted volume,
+# for example /app/data/bot_data.db
+DATABASE_PATH=data/bot_data.db
